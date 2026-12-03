@@ -19,5 +19,7 @@ A TikTok URL can also be passed as a path. Opening one of these starts the downl
 ## Links
 
 - [Website](https://tt.fomevod.bid/)
+- [Privacy Policy](https://tt.fomevod.bid/privacy.html)
+- [Terms of Use](https://tt.fomevod.bid/terms.html)
 - [Source code on GitHub](https://github.com/fknives/Android-App-TikTok-Downloader)
 - [Source code on Forgejo](https://git.fomevod.bid/android-apps/TikTok-Downloader)

@@ -305,6 +305,37 @@ main {
   fill: currentColor;
 }
 
+.header_link--text {
+  align-items: center;
+  font-size: 0.8em;
+  text-decoration: none;
+}
+
+.policy h1 {
+  margin-bottom: 0.25rem;
+}
+
+.policy .policy_updated {
+  margin: 0 0 1.5rem;
+  color: var(--text);
+  font-size: 0.8em;
+  text-align: center;
+  opacity: 0.7;
+}
+
+.policy p {
+  margin: 0 0 1rem;
+  color: var(--text);
+  font-size: 0.85em;
+  line-height: 1.5;
+}
+
+.policy .policy_back {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--outline-variant);
+}
+
 @media (min-width: 480px) {
   main {
     padding: 1rem 1rem 2rem;
